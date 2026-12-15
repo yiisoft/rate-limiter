@@ -13,7 +13,7 @@ use function is_string;
 final class LimitCallback implements LimitPolicyInterface
 {
     /**
-     * @psalm-param Closure(ServerRequestInterface) $receiver
+     * @param Closure(ServerRequestInterface): mixed $receiver
      */
     public function __construct(private Closure $receiver) {}
 

@@ -12,7 +12,6 @@
 [![Code Coverage](https://codecov.io/gh/yiisoft/rate-limiter/branch/master/graph/badge.svg)](https://codecov.io/gh/yiisoft/rate-limiter)
 [![Mutation testing badge](https://img.shields.io/endpoint?style=flat&url=https%3A%2F%2Fbadge-api.stryker-mutator.io%2Fgithub.com%2Fyiisoft%2Frate-limiter%2Fmaster)](https://dashboard.stryker-mutator.io/reports/github.com/yiisoft/rate-limiter/master)
 [![static analysis](https://github.com/yiisoft/rate-limiter/workflows/static%20analysis/badge.svg)](https://github.com/yiisoft/rate-limiter/actions?query=workflow%3A%22static+analysis%22)
-[![type-coverage](https://shepherd.dev/github/yiisoft/rate-limiter/coverage.svg)](https://shepherd.dev/github/yiisoft/rate-limiter)
 
 Rate limiter middleware helps to prevent abuse by limiting the number of requests that could be me made consequentially.
 
@@ -22,7 +21,7 @@ If too many requests are received from a user within the stated period of the ti
 
 ## Requirements
 
-- PHP 8.0 - 8.5.
+- PHP 8.0 - 8.6.
 
 ## Installation
 
