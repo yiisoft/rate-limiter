@@ -15,7 +15,7 @@ final class LimitPerIp implements LimitPolicyInterface
 
     private function getIp(ServerRequestInterface $request): string
     {
-        /** @psalm-var array{REMOTE_ADDR?: string} $server */
+        /** @var array{REMOTE_ADDR?: string} $server */
         $server = $request->getServerParams();
 
         return $server['REMOTE_ADDR'] ?? '';

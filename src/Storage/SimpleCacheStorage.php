@@ -25,7 +25,6 @@ final class SimpleCacheStorage implements StorageInterface
 
     public function get(string $key): ?float
     {
-        /** @psalm-suppress MixedAssignment */
         $value = $this->cache->get($key);
 
         return (is_int($value) || is_float($value)) ? (float) $value : null;
