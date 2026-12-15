@@ -20,7 +20,7 @@ use Yiisoft\Yii\RateLimiter\Policy\LimitPolicyInterface;
  * minutes. If too many requests are received from a user within the stated period of the time, a response with status
  * code 429 (meaning "Too Many Requests") should be returned.
  *
- * @psalm-type CounterIdCallback = callable(ServerRequestInterface):string
+ * @phpstan-type CounterIdCallback = callable(ServerRequestInterface):string
  */
 final class LimitRequestsMiddleware implements MiddlewareInterface
 {
