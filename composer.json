@@ -31,7 +31,7 @@
         }
     ],
     "require": {
-        "php": "8.0 - 8.5",
+        "php": "8.0 - 8.6",
         "psr/http-factory": "^1.0",
         "psr/http-message": "^1.1|^2.0",
         "psr/http-message-implementation": "1.0",
@@ -70,6 +70,7 @@
         "cs-fix": "php-cs-fixer fix",
         "dependency-analyser": "composer-dependency-analyser",
         "phpstan": "phpstan",
+        "psalm": "psalm",
         "rector": "rector",
         "test": "phpunit --testdox --no-interaction",
         "test-watch": "phpunit-watcher watch"

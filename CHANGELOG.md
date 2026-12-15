@@ -3,6 +3,7 @@
 ## 3.0.1 under development
 
 - Chg #87: Replace Psalm with PHPStan (@dyaskur)
+- Enh #88: Add PHP 8.6 support (@dyaskur)
 - Chg #82: Change PHP version constraint to `8.0 - 8.5` (@vjik)
 - Enh #81: Add explicit imports for functions and classes in use sections (@vjik)
 
